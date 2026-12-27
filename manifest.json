@@ -1,0 +1,282 @@
+{
+  "hardware": {
+    "model": "Dell Latitude 5400",
+    "cpu": "Intel Core i5-8265U",
+    "graphics": "Intel UHD Graphics 620",
+    "memory": "32 GB DDR4 2400 MHz (macOS-reported; physical slot layout unverified)",
+    "smbios": "MacBookPro15,2",
+    "macos": "15.8.3 (24H241)",
+    "graphics_vram_reported_mb": 1536
+  },
+  "source": "Read-only EFI audit of currently running Sequoia installation, 2026-12-28",
+  "acpi": [
+    {
+      "path": "SSDT-ALSD.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-BUS0.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-EC.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-GPI0.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-MCHC.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-PMC.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-PLUG.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-PNLF.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-RTCAWAC.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-USBX.aml",
+      "present": true
+    },
+    {
+      "path": "SSDT-XOSI.aml",
+      "present": true
+    }
+  ],
+  "kexts": [
+    {
+      "path": "Lilu.kext",
+      "version": "1.7.3",
+      "bundle_id": "as.vit9696.Lilu",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "AppleALC.kext",
+      "version": "1.9.9",
+      "bundle_id": "as.vit9696.AppleALC",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "BTLEAdvFixup.kext",
+      "version": "0.9.12",
+      "bundle_id": "org.forbiddenitlwm.BTLEAdvFixup",
+      "min_kernel": "24.0.0",
+      "max_kernel": "24.99.99"
+    },
+    {
+      "path": "BlueToolFixup.kext",
+      "version": "2.7.3",
+      "bundle_id": "as.acidanthera.BlueToolFixup",
+      "min_kernel": "21.0.0",
+      "max_kernel": ""
+    },
+    {
+      "path": "BrightnessKeys.kext",
+      "version": "1.0.4",
+      "bundle_id": "as.acidanthera.BrightnessKeys",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "ForbiddenItlwm.kext",
+      "version": "0.7.0",
+      "bundle_id": "org.forbiddenitlwm.ForbiddenItlwm",
+      "min_kernel": "24.0.0",
+      "max_kernel": "24.99.99"
+    },
+    {
+      "path": "IntelBluetoothFirmware.kext",
+      "version": "2.5.4",
+      "bundle_id": "com.zxystd.IntelBluetoothFirmware",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "IntelMausiEthernet.kext",
+      "version": "3.0.3",
+      "bundle_id": "com.insanelymac.IntelMausiEthernet",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "RestrictEvents.kext",
+      "version": "1.1.7",
+      "bundle_id": "as.vit9696.RestrictEvents",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VirtualSMC.kext",
+      "version": "1.3.9",
+      "bundle_id": "as.vit9696.VirtualSMC",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "SMCBatteryManager.kext",
+      "version": "1.3.9",
+      "bundle_id": "ru.usrsse2.SMCBatteryManager",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "SMCDellSensors.kext",
+      "version": "1.3.9",
+      "bundle_id": "as.lvs1974.SMCDellSensors",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "SMCLightSensor.kext",
+      "version": "1.3.9",
+      "bundle_id": "ru.usrsse2.SMCLightSensor",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "SMCProcessor.kext",
+      "version": "1.3.9",
+      "bundle_id": "as.vit9696.SMCProcessor",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "SMCSuperIO.kext",
+      "version": "1.3.9",
+      "bundle_id": "ru.joedm.SMCSuperIO",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "Sinetek-rtsx.kext",
+      "version": "9.0.0",
+      "bundle_id": "com.sinet3k.Sinetek-rtsx",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "USBToolBox.kext",
+      "version": "1.2.0",
+      "bundle_id": "com.dhinakg.USBToolBox.kext",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "UTBDefault.kext",
+      "version": "1.0",
+      "bundle_id": "com.dhinakg.USBToolBox.injector",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext",
+      "version": "1.0",
+      "bundle_id": "com.alexandred.VoodooI2CServices",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext",
+      "version": "1.1",
+      "bundle_id": "org.coolstar.VoodooGPIO",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooI2C.kext",
+      "version": "2.9.1",
+      "bundle_id": "com.alexandred.VoodooI2C",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext",
+      "version": "1.1.7",
+      "bundle_id": "me.kishorprins.VoodooInput",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooI2CHID.kext",
+      "version": "1.0",
+      "bundle_id": "com.alexandred.VoodooI2CHID",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooPS2Controller.kext",
+      "version": "2.3.8",
+      "bundle_id": "as.acidanthera.voodoo.driver.PS2Controller",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext",
+      "version": "2.3.8",
+      "bundle_id": "as.acidanthera.voodoo.driver.PS2Keyboard",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext",
+      "version": "2.3.8",
+      "bundle_id": "as.acidanthera.voodoo.driver.PS2Mouse",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext",
+      "version": "2.3.8",
+      "bundle_id": "as.acidanthera.voodoo.driver.PS2Trackpad",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "WhateverGreen.kext",
+      "version": "1.7.2",
+      "bundle_id": "as.vit9696.WhateverGreen",
+      "min_kernel": "",
+      "max_kernel": ""
+    },
+    {
+      "path": "XHCI-unsupported.kext",
+      "version": "0.9.2",
+      "bundle_id": "org.rehabman.injector.XHCI.unsupported",
+      "min_kernel": "",
+      "max_kernel": ""
+    }
+  ],
+  "drivers": [
+    {
+      "path": "HfsPlus.efi",
+      "present": true
+    },
+    {
+      "path": "OpenCanopy.efi",
+      "present": true
+    },
+    {
+      "path": "OpenRuntime.efi",
+      "present": true
+    },
+    {
+      "path": "ResetNvramEntry.efi",
+      "present": true
+    }
+  ],
+  "note": "No bootloader, third-party binaries, private identity, Windows or Fedora boot files included. Reconstruct only with matching trusted sources, correct licenses, and hardware-specific ACPI."
+}
